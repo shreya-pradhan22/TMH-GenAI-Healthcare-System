@@ -1,0 +1,172 @@
+.sidebar{
+    width:280px;
+    flex-shrink:0;
+    height:100vh;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+.hospital-logo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.logo-section h2 {
+  margin: 0;
+  font-size: 50px;
+  color: #1052ec;
+}
+
+.logo-section p {
+  margin: 4px 0 0;
+  color: #64748b;
+  font-size: 16px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 14px 18px;
+
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+  color: #475569;
+  transition: 0.3s;
+
+  text-decoration: none;
+}
+.menu-item:visited {
+  text-decoration: none;
+  color: inherit;
+}
+.menu-item:hover {
+  background: #eef4ff;
+  color: #2563eb;
+}
+
+.menu-item.active {
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+}
+
+.quick-actions {
+  margin-top: auto;
+  padding-top: px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.quick-actions h3 {
+  font-size: 18px;
+  color: #1e3a8a;
+  margin-bottom: 18 px;
+}
+
+.quick-actions button {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 12px;
+  color: #859fe7;
+  background: white;
+  border: 1px solid #dbe4ff;
+  border-radius: 12px;
+
+  font-size: 15px;
+  text-align: left;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.quick-actions button:hover {
+  background: #eef4ff;
+}
+
+.sidebar {
+  height: 100vh;
+  overflow-y: auto;
+  position: sticky;
+  top: 0;
+  border-right: 1px solid #e5e7eb;
+}
+.sidebar::-webkit-scrollbar {
+  width: 6  px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding: 25px 18px;
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+.sidebar-footer h4 {
+  margin: 0 0 8px;
+  color: #1e3a8a;
+  font-size: 15px;
+}
+
+.sidebar-footer p {
+  margin: 0 0 8px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.sidebar-footer small {
+  color: #758192;
+  font-size: 11px;
+}
+
+.menu a.menu-item {
+  color: #464b54;
+}
+
+.menu a.menu-item:visited {
+  color: #464b54;
+}
+
+.menu a.menu-item:hover {
+  color: #2563eb;
+}
+
+.menu a.menu-item.active {
+  color: white;
+}
+
+.sidebar-doctor {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: -35px 0 15px;
+  overflow: hidden;
+}
+
+.sidebar-doctor img {
+  width: 90%;
+  height: 130px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 12px;
+}

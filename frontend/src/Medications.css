@@ -1,0 +1,99 @@
+.medications-page {
+  width: 100%;
+  padding: 35px 40px;
+}
+
+.medications-page h1 {
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.medications-subtitle {
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.medication-form {
+  max-width: 900px;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.medication-form input,
+.medication-form select,
+.medication-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  border: 1px solid #dbe4ff;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+}
+
+.medication-form input:focus,
+.medication-form select:focus,
+.medication-form textarea:focus {
+  border-color: #2563eb;
+}
+
+.medication-form textarea {
+  height: 80px;
+  resize: none;
+}
+
+.medication-form button {
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.medication-form button:hover {
+  background: #1d4ed8;
+}
+
+.medication-records {
+  margin-top: 35px;
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.medication-records h2 {
+  color: #1e3a8a;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.medication-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.medication-table th,
+.medication-table td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.medication-table th {
+  color: #fdfeff;
+  font-weight: 600;
+}
+
+.medication-table tbody tr:hover {
+  background: #f8fafc;
+}

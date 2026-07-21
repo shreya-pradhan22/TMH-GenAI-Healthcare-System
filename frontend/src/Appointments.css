@@ -1,0 +1,122 @@
+.appointments-page {
+    width: 100%;
+    padding: 35px 40px;
+}
+
+.appointments-page h1 {
+    color: #1e3a8a;
+    margin-bottom: 30px;
+}
+
+.appointments-page form {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.appointments-page input,
+.appointments-page select,
+.appointments-page textarea {
+
+    width: 95%;
+    
+    padding: 14px;
+
+    border: 1px solid #dbe4ff;
+    border-radius: 10px;
+
+    font-size: 15px;
+    outline: none;
+}
+
+.appointments-page textarea {
+    resize: none;
+    height: 120px;
+}
+.appointments-page select {
+    width: 98% !important;
+    box-sizing: border-box;
+}
+
+.appointments-page input:focus,
+.appointments-page select:focus,
+.appointments-page textarea:focus {
+
+    border-color: #2563eb;
+}
+
+.appointments-page button {
+
+    background: #2563eb;
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    padding: 14px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.appointments-page button:hover {
+
+    background: #1d4ed8;
+
+}
+
+.action-icons{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:18px;
+}
+
+.edit-icon{
+    color:#2563eb;
+    font-size:20px;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.edit-icon:hover{
+    color:#1d4ed8;
+    transform:scale(1.15);
+}
+
+.delete-icon{
+    color:#ef4444;
+    font-size:20px;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.delete-icon:hover{
+    color:#dc2626;
+    transform:scale(1.15);
+}
+.status-badge{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-width:90px;
+    padding:6px 16px;
+    background:#DCFCE7;
+    color:#119040;
+    border-radius:999px;
+    font-size:13px;
+    font-weight:600;
+}

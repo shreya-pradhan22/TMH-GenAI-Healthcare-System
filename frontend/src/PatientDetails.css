@@ -1,0 +1,36 @@
+.patient-details {
+  width: 100%;
+  padding: 35px 40px;
+  box-sizing: border-box;
+}
+
+.patient-details h1 {
+  color: #1e3a8a;
+  margin-bottom: 25px;
+}
+
+.patient-info-card {
+  max-width: 750px;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.patient-info-card p {
+  padding: 14px 0;
+  margin: 0;
+  color: #475569;
+  font-size: 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.patient-info-card p:last-child {
+  border-bottom: none;
+}
+
+.patient-info-card strong {
+  color: #1e3a8a;
+  display: inline-block;
+  width: 130px;
+}
