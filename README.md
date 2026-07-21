@@ -136,9 +136,8 @@ This project is developed for educational and demonstration purposes. The AI ass
 
 ## Author
 
-**Name:** __________  
-**Institution:** __________  
-**Department:** __________  
+**Name:** Shreya Pradhan    
+**Department:** Computer Science and Engineering
 
 ## Acknowledgement
 
